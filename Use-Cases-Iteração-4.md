@@ -4,7 +4,7 @@ Quero fazer um anúncio de voluntariado
 
 **Cenário 1: Anúncio de ação de voluntariado**
 -Dado que fiz login na Help2Everyone com uma conta do tipo empresa, entro na minha conta pessoal
--
+
 
 **O Artur pesquisa uma ação de voluntariado por tema**
 Sendo o Artur, um estudante de Biologia e visitante do site Help2Everyone, 
