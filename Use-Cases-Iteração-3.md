@@ -13,8 +13,7 @@ E escolho conta de voluntário
 -Quando introduzo os meus dados de entrada
 -Então a página é atualizada com uma mensagem de erro
 
-
-
+**********************************************************
 **O Artur faz uma candidatura a uma ação de voluntariado**
 Sendo o Artur, um utilizador da Help2Eveyone, 
 Quero candidatar-me a uma ação de voluntariado publicada na plataforma 
@@ -25,8 +24,6 @@ E clico no evento específico que me chamou à atenção,
 E entro na página do evento, 
 -Quando clico no botão “aderir”, 
 -Então a página atualiza e apresenta o texto “Candidatura enviada com sucesso” 
-
- 
 
 **Cenário2: Candidatura com erros**
 -Dado que estou na página de um evento no qual eu pretendo participar, com o login efetuado, 
