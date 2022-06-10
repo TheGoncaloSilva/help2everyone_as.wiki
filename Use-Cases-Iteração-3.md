@@ -15,11 +15,11 @@ E escolho conta de voluntário
 
 
 
-**O Artur faz uma candidatura a uma ação de voluntariado **
+**O Artur faz uma candidatura a uma ação de voluntariado**
 Sendo o Artur, um utilizador da Help2Eveyone, 
 Quero candidatar-me a uma ação de voluntariado publicada na plataforma 
 
-**Cenário1: Candidatura com sucesso **
+**Cenário1: Candidatura com sucesso**
 -Dado que estou na página da Help2Everyone, na secção de Eventos, com o login efetuado, 
 E clico no evento específico que me chamou à atenção,  
 E entro na página do evento, 
@@ -28,7 +28,7 @@ E entro na página do evento,
 
  
 
-**Cenário2: Candidatura com erros **
+**Cenário2: Candidatura com erros**
 -Dado que estou na página de um evento no qual eu pretendo participar, com o login efetuado, 
 -Quando clico no botão “aderir”. 
 -Então a página atualiza com uma mensagem de erro. 
