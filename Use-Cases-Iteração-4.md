@@ -24,7 +24,7 @@ E Escolho no Cabeçalho de pesquisa a opção de filtrar por Distrito E escolho 
 -Então a página de resultado apresenta a menção “Não há resultados para a tua pesquisa” na página 
 
 *******************************************************************************
-**O Artur faz registo na aplicação **
+**O Artur faz registo na aplicação**
 Sendo que o Artur, quer participar em ações de voluntariado, 
 Quero me registar na plataforma da Help2Everyone de modo a poder candidatar-me às várias ações geridas pela plataforma. 
 
