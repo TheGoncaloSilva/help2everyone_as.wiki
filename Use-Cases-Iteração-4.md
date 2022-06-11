@@ -3,7 +3,11 @@ Sendo o Artur, o responsável pelas ações de voluntariado da empresa BioLiving
 Quero fazer um anúncio de voluntariado 
 
 **Cenário 1: Anúncio de ação de voluntariado**
--Dado que fiz login na Help2Everyone com uma conta do tipo empresa, entro na minha conta pessoal
+-Dado que fiz login na Help2Everyone com uma conta do tipo empresa,  
+E entro na minha conta pessoal 
+-Quando seleciono o botão de criar evento 
+E termino o preenchimento dos campos necessários 
+-Então a página atualiza com uma mensagem de sucesso e o evento criado fica acessível na página de “Eventos” 
 
 ********************************************************************
 **O Artur pesquisa uma ação de voluntariado por tema**
@@ -21,10 +25,21 @@ E escolho “Ambiente”
 -Dado que estou na página Help2Everyone, na secção de Eventos 
 E Escolho no Cabeçalho de pesquisa a opção de filtrar por Distrito E escolho “Braga”, 
 -Quando seleciono o botão de iniciar pesquisa 
--Então a página de resultado apresenta a menção “Não há resultados para a tua pesquisa” na página 
+-Então a página de resultado apresenta a menção “Não há resultados para a tua pesquisa”
 
 *******************************************************************************
 **O Artur faz registo na aplicação**
 Sendo que o Artur, quer participar em ações de voluntariado, 
 Quero me registar na plataforma da Help2Everyone de modo a poder candidatar-me às várias ações geridas pela plataforma. 
 
+**Cenário 1: Registo com sucesso**
+- Dado que estou na página de registo da Help2Everyone 
+- Quando termino o preenchimento dos campos necessários 
+- Então a página atualiza com uma mensagem de sucesso e faz o login automático 
+
+**Cenário 2: Registo sem sucesso**
+- Dado que estou na página de registo da Help2Everyone 
+- Quando termino o preenchimento dos campos necessários 
+- Então a página atualiza com uma mensagem de erro e os campos mal preenchidos ficam sinalizados a vermelho 
+
+ 
